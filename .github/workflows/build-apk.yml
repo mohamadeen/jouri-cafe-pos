@@ -28,6 +28,7 @@ jobs:
           name: Jouri-APK
           path: Jouri.apk
       - name: Publish release
+        if: github.ref == 'refs/heads/main'
         uses: softprops/action-gh-release@v2
         with:
           tag_name: jouri-v${{ github.run_number }}
